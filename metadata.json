@@ -1,0 +1,6 @@
+{
+  "name": "BeatStudio DAW",
+  "description": "Estação de trabalho de áudio digital completa inspirada no FL Studio com sequenciador por passos, piano roll, mixer de efeitos, sintetizadores e exportação WAV.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
